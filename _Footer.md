@@ -1,5 +1,6 @@
 # ## ### 
-![스크린샷 2024-07-08 085622](https://github.com/user-attachments/assets/ef61c1f4-d7e9-4fe7-a118-090ffd755edd)
+![스크린샷 2024-07-08 143355](https://github.com/user-attachments/assets/1d11d976-e068-42ef-abcf-37c7490eff6a)
+
 
 이미지만 업로드 가능한걸까..?
 
